@@ -1,0 +1,14 @@
+{
+  "name": "discord-demo-bot",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Discord interactions bot with synthetic demo data",
+  "engines": {
+    "node": ">=20.6"
+  },
+  "scripts": {
+    "start": "node --env-file=.env index.js",
+    "register": "node --env-file=.env register-command.js",
+    "test": "node --test"
+  }
+}
